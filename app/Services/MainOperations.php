@@ -12,4 +12,26 @@ class MainOperations
         // nova implementação --> que duplique o número de caracteres
         // return bin2hex(random_bytes($numchars));
     }
+
+    public static function mathOperation($a, $b, $operation): int|float|null
+    {
+        // executa uma daas quatros operações matemáticas básicas
+        switch ($operation) {
+            case 'add':
+                return $a + $b;
+                break;
+            case 'subtract':
+                return $a - $b;
+                break;
+            case 'multiply':
+                return $a * $b;
+                break;
+            case 'divide':
+                return $a / $b;
+                break;
+            default:
+                return null;
+                break;
+        }
+    }
 }
