@@ -3,10 +3,10 @@
 test('example', function () {
 
     // primeira versão
-    // $value = true;
+    $value = true;
 
     // segunda versão
-    $value = false;
+    // $value = false;
 
     expect($value)->toBeTrue();
 });
